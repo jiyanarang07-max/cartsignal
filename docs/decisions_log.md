@@ -110,3 +110,14 @@ a predictive machine learning model.
 
 Explainability and analytical correctness
 are more important than unnecessary complexity.
+
+## Day 2 — Business Analytics and SQL
+
+- Selected SQLite because it is lightweight and reproducible.
+- Separated checkouts and orders into relational tables.
+- Used shipped orders as the denominator for RTO rate.
+- Distinguished checkout conversion from successful delivery.
+- Used hypothetical recovery rates instead of claiming actual revenue.
+- Implemented 10 business queries using aggregations,
+  joins, CTEs and window functions.
+- Added independent metric verification.
